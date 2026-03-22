@@ -1,0 +1,20 @@
+Hostel Electricity Usage Analysis & Prediction System
+Data Mining Report
+====================
+
+Peak usage days (sorted by total usage):
+- 2007-01-12: 3134.942
+- 2007-02-12: 2946.188
+- 2007-01-04: 2785.952
+- 2007-01-01: 2749.004
+- 2007-02-10: 2198.864
+
+Peak hour (highest average load over all days): 21:00
+Average usage during peak hour: 1.692
+
+Monthly usage summary (month, total_usage):
+- Month 1: 19726.624
+- Month 2: 18138.856
+
+Outlier days detected (date, total_usage):
+- No strong outliers detected based on the chosen threshold.

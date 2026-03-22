@@ -1,0 +1,26 @@
+Hostel Electricity Usage Analysis & Prediction System
+Model Summary Report
+======================
+
+Dataset name          : power_cosump
+Number of records     : 34538
+Number of columns     : 16
+Training set size     : 27630
+Test set size         : 6908
+
+Features used for modelling:
+- month
+- day
+- weekday
+- hour
+- is_weekend
+- Global_reactive_power
+- Voltage
+- Global_intensity
+- Sub_metering_1
+- Sub_metering_2
+- Sub_metering_3
+
+Models built:
+- Linear Regression (baseline linear model)
+- Random Forest Regressor (tree based ensemble model)

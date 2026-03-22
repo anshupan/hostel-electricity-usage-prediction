@@ -1,0 +1,46 @@
+Hostel Electricity Usage Analysis & Prediction System
+Detailed Evaluation Report (Subgrade Based)
+=====================================================
+
+A. Model Performance Subgrade
+--------------------------------
+Linear Regression - MAE : 0.0244
+Linear Regression - RMSE: 0.0373
+Linear Regression - R2  : 0.9988
+
+Random Forest   - MAE : 0.0105
+Random Forest   - RMSE: 0.0263
+Random Forest   - R2  : 0.9994
+
+Model comparison ranking (based on RMSE):
+1) Random Forest (lower RMSE)
+2) Linear Regression
+
+B. Data Quality Subgrade
+-------------------------
+Approximate missing value percentage in raw data: 0.30%
+Number of detected outlier days (based on z-score): 0
+Data consistency: After preprocessing, missing values are handled using
+simple mean imputation for numeric fields and rows with missing target
+values are dropped. This gives a reasonably clean dataset for modelling.
+
+C. Data Mining Subgrade
+------------------------
+Highest consumption day: 2007-01-12  (total usage ≈ 3134.942)
+Peak usage hour of the day: 21:00 (highest average load over all days)
+Month with highest total usage: 1  (total usage ≈ 19726.624)
+Overall, the monthly trend shows how consumption is distributed across
+the selected two months and helps to identify heavier usage periods.
+
+D. Prediction Accuracy Subgrade
+--------------------------------
+The models are evaluated on a separate test set that was not used during
+training. The Random Forest model generally achieves lower error than
+the Linear Regression model.
+
+For the Random Forest model, the average absolute error is about 0.0105, while the largest observed absolute error on
+the test set is about 0.4568.
+Most prediction errors are small compared to the scale of the target,
+which means the model is able to follow the overall pattern of the
+electricity usage. The Actual vs Predicted graph stored in the graphs
+folder visually confirms this behaviour.
